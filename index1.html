@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Buat Survei Riset Aplikasi Bengkel — Isi Survei 3 Menit</title>
+    <meta name="description" content="Isi survei 3 menit untuk bantu kami membangun aplikasi bengkel: pengingat servis otomatis, catatan rapi, dan stok lebih aman. Survei gratis untuk pemilik bengkel motor/mobil." />
+    <meta name="keywords" content="aplikasi bengkel, software bengkel, digitalisasi bengkel, pengingat servis otomatis" />
+    <meta name="author" content="Alvira Team" />
+    <meta name="theme-color" content="#F8FAFC" />
+
+    <link rel="canonical" href="https://example.com/" />
+
+    <script>
+      tailwind = { config: { theme: { extend: { colors: { primary: '#2563EB', softgray: '#F3F4F6' } } } } }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* small helper to keep focused outlines visible */
+      :root{ color-scheme: light; }
+    </style>
+
+    <!-- FAQ schema (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"Apakah survei ini gratis?","acceptedAnswer":{"@type":"Answer","text":"Ya — survei ini 100% gratis dan digunakan untuk riset pengembangan aplikasi bengkel."}},
+        {"@type":"Question","name":"Apakah ini semacam penawaran jualan?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Ini riset independen untuk memahami kebutuhan bengkel. Kami menghubungi hanya peserta terpilih untuk uji coba jika mereka setuju."}},
+        {"@type":"Question","name":"Berapa lama survei ini?","acceptedAnswer":{"@type":"Answer","text":"Estimasi 3 menit — sebagian pertanyaan singkat dan pilihan ganda."}},
+        {"@type":"Question","name":"Apa bukti bahwa aplikasi ini sedang dibuat?","acceptedAnswer":{"@type":"Answer","text":"Tim pengembang kami telah membuat prototipe & kami sedang mengumpulkan data untuk prioritas fitur. Peserta survei berpeluang mendapat akses uji coba prioritas."}},
+        {"@type":"Question","name":"Apa manfaat saya isi survei?","acceptedAnswer":{"@type":"Answer","text":"Akses hasil riset, prioritas trial, dan diskon peluncuran jika Anda memilih untuk ikut uji coba."}}
+      ]
+    }
+    </script>
+  </head>
+  <body class="antialiased text-gray-800 bg-white">
+    <header class="bg-white">
+      <div class="max-w-4xl mx-auto px-6 py-8">
+        <div class="flex items-center justify-between">
+          <div class="text-lg font-semibold text-primary">Alvira Team</div>
+          <nav class="text-sm text-gray-600 hidden md:flex gap-6">
+            <a href="#why" class="hover:underline">Kenapa</a>
+            <a href="#solution" class="hover:underline">Solusi</a>
+            <a href="#faq" class="hover:underline">FAQ</a>
+            <a href="#survey" class="bg-primary text-white px-3 py-2 rounded-md shadow-sm hover:opacity-95">Isi Survei</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="bg-softgray py-12">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">Bikin pelanggan bengkel lebih sering balik servis — otomatis lewat WhatsApp</h1>
+          <p class="mt-4 text-gray-700 text-base sm:text-lg">Kami sedang meneliti kebutuhan bengkel di Indonesia untuk membuat sistem servis otomatis yang benar-benar berguna.</p>
+          <div class="mt-8 flex justify-center gap-4">
+            <a id="survey-cta" href="#survey" class="inline-flex items-center px-5 py-3 bg-primary text-white rounded-lg shadow-md text-sm font-medium hover:opacity-95">Isi Survei 3 Menit</a>
+            <a href="#why" class="inline-flex items-center px-5 py-3 border border-gray-200 rounded-lg text-sm text-gray-700 hover:bg-gray-50">Kenapa riset ini?</a>
+          </div>
+          <p class="mt-4 text-xs text-gray-500">Survei singkat & aman — tidak ada penjualan mendesak.</p>
+        </div>
+      </section>
+
+      <!-- PROBLEMS -->
+      <section id="problems" class="py-12">
+        <div class="max-w-4xl mx-auto px-6">
+          <h2 class="text-lg font-semibold text-gray-900">Masalah yang sering dialami bengkel</h2>
+          <p class="mt-2 text-gray-600">Masalah praktis yang kami dengar dari pemilik bengkel setiap hari.</p>
+
+          <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <li class="flex gap-3 p-4 bg-white rounded-lg shadow-sm">
+              <div class="flex-none w-10 h-10 bg-blue-50 text-primary rounded-full flex items-center justify-center">💬</div>
+              <div>
+                <div class="font-medium">Pelanggan lupa jadwal servis</div>
+                <div class="text-sm text-gray-600">Banyak pelanggan tidak kembali karena tidak ada pengingat yang jelas.</div>
+              </div>
+            </li>
+
+            <li class="flex gap-3 p-4 bg-white rounded-lg shadow-sm">
+              <div class="flex-none w-10 h-10 bg-blue-50 text-primary rounded-full flex items-center justify-center">📦</div>
+              <div>
+                <div class="font-medium">Stok suku cadang tidak terkontrol</div>
+                <div class="text-sm text-gray-600">Kehabisan suku cadang popular tepat saat dibutuhkan.</div>
+              </div>
+            </li>
+
+            <li class="flex gap-3 p-4 bg-white rounded-lg shadow-sm">
+              <div class="flex-none w-10 h-10 bg-blue-50 text-primary rounded-full flex items-center justify-center">📝</div>
+              <div>
+                <div class="font-medium">Catatan servis tidak terstruktur</div>
+                <div class="text-sm text-gray-600">Riwayat pelanggan tersebar di buku atau kepala mekanik.</div>
+              </div>
+            </li>
+
+            <li class="flex gap-3 p-4 bg-white rounded-lg shadow-sm">
+              <div class="flex-none w-10 h-10 bg-blue-50 text-primary rounded-full flex items-center justify-center">⏳</div>
+              <div>
+                <div class="font-medium">Butuh waktu untuk follow-up pelanggan</div>
+                <div class="text-sm text-gray-600">Follow-up manual memakan waktu staf yang sudah sibuk.</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- WHY (research purpose) -->
+      <section id="why" class="py-12 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="text-xl font-semibold text-gray-900">Kenapa kami lakukan riset ini</h2>
+          <p class="mt-3 text-gray-700">Bukan untuk jualan — kami ingin memahami masalah nyata di bengkel agar solusi yang dibuat benar-benar membantu. Hasil riset digunakan untuk menentukan prioritas fitur yang berguna, bukan hanya fitur yang terlihat menarik di demo.</p>
+          <ul class="mt-4 space-y-2 text-gray-600">
+            <li>Memastikan fitur pengingat benar-benar sesuai kebiasaan pelanggan.</li>
+            <li>Memprioritaskan automasi yang memang menghemat waktu mekanik.</li>
+            <li>Merancang alur yang mudah dipakai oleh staf bengkel.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SOLUTIONS (benefits) -->
+      <section id="solution" class="py-12 bg-softgray">
+        <div class="max-w-4xl mx-auto px-6">
+          <h2 class="text-xl font-semibold text-gray-900">Solusi yang sedang kami kembangkan (manfaat)</h2>
+          <p class="mt-3 text-gray-700">Kami fokus pada manfaat praktis, bukan daftar fitur teknis.</p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <div class="font-semibold text-gray-900">Pelanggan balik lebih sering</div>
+              <div class="text-sm text-gray-600 mt-2">Pengingat otomatis lewat WhatsApp/WA Business yang dikirim tepat waktu.</div>
+            </div>
+
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <div class="font-semibold text-gray-900">Stok lebih aman</div>
+              <div class="text-sm text-gray-600 mt-2">Peringatan stok dan rekomendasi pengadaan untuk suku cadang penting.</div>
+            </div>
+
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <div class="font-semibold text-gray-900">Catatan rapi & mudah dicari</div>
+              <div class="text-sm text-gray-600 mt-2">Riwayat servis per kendaraan dan catatan penggantian suku cadang.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFITS FOR SURVEY PARTICIPANTS -->
+      <section id="benefits" class="py-12 bg-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+          <h2 class="text-lg font-semibold text-gray-900">Manfaat bagi yang mengisi survei</h2>
+          <ul class="mt-4 space-y-2 text-gray-700 text-left inline-block text-sm">
+            <li>• Dapat ringkasan hasil riset yang relevan untuk bengkel.</li>
+            <li>• Prioritas akses uji coba (early access) untuk sistem yang dikembangkan.</li>
+            <li>• Diskon khusus saat peluncuran untuk peserta survei.</li>
+            <li>• Dampak: membantu bisnis bengkel menjadi lebih tertata dan menguntungkan.</li>
+          </ul>
+          <div class="mt-6">
+            <a href="#survey" class="inline-block bg-primary text-white px-5 py-3 rounded-lg shadow-md">Isi Survei 3 Menit</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SURVEY ANCHOR (placeholder) -->
+      <section id="survey" class="py-12 bg-softgray">
+        <div class="max-w-2xl mx-auto px-6 text-center">
+          <h2 class="text-lg font-semibold text-gray-900">Mulai Survei</h2>
+          <p class="mt-2 text-gray-700">Klik tombol di bawah untuk membuka survei singkat. (Formulir akan terbuka di tab baru.)</p>
+          <div class="mt-6">
+            <a href="https://forms.gle/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-primary text-white px-5 py-3 rounded-lg shadow-md">Buka Survei — 3 Menit</a>
+          </div>
+          <p class="mt-3 text-xs text-gray-500">Survei anonim kecuali Anda memilih untuk meninggalkan kontak.</p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="py-12 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="text-lg font-semibold text-gray-900">FAQ</h2>
+          <div class="mt-4 space-y-3">
+            <details class="p-4 bg-softgray rounded-lg">
+              <summary class="font-medium">Apakah survei ini gratis?</summary>
+              <div class="mt-2 text-gray-600">Ya — survei ini gratis. Kami mengumpulkan data untuk riset pengembangan aplikasi bengkel.</div>
+            </details>
+
+            <details class="p-4 bg-softgray rounded-lg">
+              <summary class="font-medium">Apakah ini jualan?</summary>
+              <div class="mt-2 text-gray-600">Tidak. Tujuan utama adalah riset. Jika ada penawaran uji coba, itu bersifat terpisah dan sukarela.</div>
+            </details>
+
+            <details class="p-4 bg-softgray rounded-lg">
+              <summary class="font-medium">Berapa lama survei ini?</summary>
+              <div class="mt-2 text-gray-600">Estimasi 3 menit. Pertanyaan singkat dan mudah diisi.</div>
+            </details>
+
+            <details class="p-4 bg-softgray rounded-lg">
+              <summary class="font-medium">Apa bukti aplikasi ini sedang dibuat?</summary>
+              <div class="mt-2 text-gray-600">Kami sedang mengembangkan prototipe berdasarkan masukan awal. Hasil survei akan membantu menentukan prioritas fitur dan peserta uji coba.</div>
+            </details>
+
+            <details class="p-4 bg-softgray rounded-lg">
+              <summary class="font-medium">Apa manfaat saya mengisi survei?</summary>
+              <div class="mt-2 text-gray-600">Anda mendapat ringkasan hasil, prioritas untuk uji coba, dan potensi diskon saat peluncuran.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-gray-100">
+      <div class="max-w-4xl mx-auto px-6 py-6 flex items-center justify-between text-sm text-gray-600">
+        <div> Dikelola oleh Alvira Team — riset independen 2025.</div>
+        <div><a href="#" class="hover:underline">Kontak</a></div>
+      </div>
+    </footer>
+
+    <script>
+      // smooth scroll for in-page anchors
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click', function(e){
+          const target = this.getAttribute('href');
+          if(target.startsWith('#') && target.length>1){
+            const el = document.querySelector(target);
+            if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); el.focus({preventScroll:true}); }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
